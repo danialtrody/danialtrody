@@ -4,7 +4,7 @@
 - 💻 Full-Stack & Backend Developer  
 - 🔐 Interested in Cybersecurity and Web Development  
 
-[![Download Resume](https://img.shields.io/badge/Download_CV-📄-blue?style=for-the-badge)](https://github.com/danialtrody/danialtrody/raw/main/Danial%20Trody%20CV.pdf)
+[![Download Resume](https://img.shields.io/badge/Download_CV-📄-blue?style=for-the-badge)](https://github.com/danialtrody/danialtrody/raw/main/Danial%20Trody-CV.pdf)
 
 ---
 
